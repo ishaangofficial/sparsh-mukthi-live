@@ -1,0 +1,18 @@
+{
+  "name": "sparsh-mukthi-functions",
+  "private": true,
+  "engines": {
+    "node": "20"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "echo \"No build step for JS\"",
+    "deploy": "echo \"Use: firebase deploy --only functions\""
+  },
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.4",
+    "firebase-admin": "^12.6.0",
+    "firebase-functions": "^5.0.1",
+    "resend": "^6.9.1"
+  }
+}
